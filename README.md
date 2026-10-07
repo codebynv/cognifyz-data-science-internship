@@ -1,0 +1,66 @@
+# Cognifyz Data Science Internship
+
+## Overview
+This repository contains the completed tasks for the Cognifyz Data Science Internship. The internship involves performing various data analysis and feature engineering tasks on a provided restaurant dataset.
+
+## Dataset
+The project uses the provided `Dataset .csv` file, which contains information on over 9,500 restaurants, including cuisines, aggregate ratings, geographic locations, and service availability.
+
+## Completed Levels
+
+### Level 1
+1. **Data Exploration and Preprocessing**: Initial dataset loading, summary statistics, and missing value handling.
+2. **Descriptive Analysis**: Statistical summaries of categorical variables (like top cities and cuisines).
+3. **Geospatial Analysis**: Visualization of restaurant locations on maps and rating variations across locations.
+
+**Notebook**: [`level-1/Cognifyz_Level_1.ipynb`](level-1/Cognifyz_Level_1.ipynb)
+
+### Level 2
+1. **Table Booking and Online Delivery**: Analysis of restaurant service availability and its relationship to ratings.
+2. **Price Range Analysis**: Exploration of price range distributions and average ratings.
+3. **Feature Engineering**: Creating new analytical features (like name/address length) and encoding categorical flags.
+
+**Notebook**: [`level-2/Cognifyz_Level_2.ipynb`](level-2/Cognifyz_Level_2.ipynb)
+
+## Technologies
+- **Python**
+- **Pandas** (Data manipulation)
+- **NumPy** (Numerical operations)
+- **Matplotlib** & **Seaborn** (Data visualization)
+- **Jupyter Notebook** (Interactive analysis)
+
+## Project Structure
+```
+Cognifyz x Data Science/
+├── Dataset .csv
+├── Data Science.pdf
+├── level-1/
+│   └── Cognifyz_Level_1.ipynb
+├── level-2/
+│   └── Cognifyz_Level_2.ipynb
+├── outputs/
+│   └── figures/
+│       ├── level-1/
+│       └── level-2/
+├── README.md
+└── requirements.txt
+```
+
+## How to Run
+1. Install dependencies: `pip install -r requirements.txt`
+2. Ensure `Dataset .csv` is present in the root directory.
+3. Open the notebooks using Jupyter: `jupyter notebook`
+4. The notebooks already contain executed outputs, but you can re-run them sequentially to reproduce the analyses.
+
+## Key Findings
+- The dataset consists of 9,551 restaurants.
+- **Top City**: New Delhi (5,473 restaurants).
+- **Most Common Cuisine**: North Indian.
+- **Table Booking**: Available in ~12.12% of restaurants. Restaurants with table bookings tend to have higher average ratings (3.44 vs 2.56).
+- **Online Delivery**: Available in ~25.66% of restaurants.
+- **Price Range**: The most common price range category is 1. The highest average ratings are associated with the 'Dark Green' rating color.
+
+## Visualizations
+Generated visualization figures are stored under:
+- `outputs/figures/level-1/`
+- `outputs/figures/level-2/`
