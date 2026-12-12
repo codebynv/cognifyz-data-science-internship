@@ -64,3 +64,7 @@ Cognifyz x Data Science/
 Generated visualization figures are stored under:
 - `outputs/figures/level-1/`
 - `outputs/figures/level-2/`
+
+## Notebook reproducibility checklist
+
+Before rerunning a notebook, confirm that the dataset is available at the documented path and that the required packages are installed. Execute cells in order from a clean kernel so derived columns are not accidentally inherited from an earlier session. When changing preprocessing or feature engineering, regenerate dependent charts and update the written findings to match the new outputs.
