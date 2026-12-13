@@ -68,3 +68,13 @@ Generated visualization figures are stored under:
 ## Notebook reproducibility checklist
 
 Before rerunning a notebook, confirm that the dataset is available at the documented path and that the required packages are installed. Execute cells in order from a clean kernel so derived columns are not accidentally inherited from an earlier session. When changing preprocessing or feature engineering, regenerate dependent charts and update the written findings to match the new outputs.
+
+## Analysis interpretation checks
+
+Before presenting a chart or written conclusion from the restaurant dataset, check the denominator and the data treatment behind the result:
+
+- Report the number of non-null records used for each metric, not only the full dataset row count.
+- Compare groups using the same rating and missing-value rules.
+- Distinguish a correlation or group difference from a causal explanation.
+- Label category encodings and rating bands clearly so chart colors are not mistaken for numeric values.
+- Re-run the relevant notebook cells from a clean kernel after changing preprocessing, then confirm that the narrative matches the regenerated figures.
