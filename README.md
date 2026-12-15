@@ -78,3 +78,13 @@ Before presenting a chart or written conclusion from the restaurant dataset, che
 - Distinguish a correlation or group difference from a causal explanation.
 - Label category encodings and rating bands clearly so chart colors are not mistaken for numeric values.
 - Re-run the relevant notebook cells from a clean kernel after changing preprocessing, then confirm that the narrative matches the regenerated figures.
+
+## Notebook hand-off checklist
+
+Before sharing a notebook as a completed internship task:
+
+- Restart the kernel and run all cells in order.
+- Confirm that the notebook does not depend on a local absolute file path.
+- Keep exploratory scratch cells separate from the final analysis flow.
+- Add axis labels, units, and useful titles to every chart.
+- Ensure each conclusion points to a result visible in the notebook and does not overstate what the data establishes.
