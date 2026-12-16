@@ -88,3 +88,7 @@ Before sharing a notebook as a completed internship task:
 - Keep exploratory scratch cells separate from the final analysis flow.
 - Add axis labels, units, and useful titles to every chart.
 - Ensure each conclusion points to a result visible in the notebook and does not overstate what the data establishes.
+
+## Dataset lineage notes
+
+For each notebook result, record the source dataset file, row count before filtering, filters applied, and any derived columns used. This makes charts and summary statistics easier to reproduce and prevents conclusions from becoming detached from the data preparation steps.
