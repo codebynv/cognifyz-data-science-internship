@@ -92,3 +92,14 @@ Before sharing a notebook as a completed internship task:
 ## Dataset lineage notes
 
 For each notebook result, record the source dataset file, row count before filtering, filters applied, and any derived columns used. This makes charts and summary statistics easier to reproduce and prevents conclusions from becoming detached from the data preparation steps.
+
+## Geographic analysis sanity checks
+
+Before interpreting location-based restaurant patterns:
+
+- Check latitude and longitude ranges and identify missing or invalid coordinates.
+- Inspect whether multiple records share the same coordinates unexpectedly.
+- Confirm that geographic comparisons use a consistent distance or region definition.
+- Avoid interpreting coordinate clusters without checking sample sizes.
+- Separate map display filters from the dataset used for statistical calculations.
+- State the geographic coverage and limitations alongside any location-based conclusion.
