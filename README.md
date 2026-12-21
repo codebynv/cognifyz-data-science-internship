@@ -103,3 +103,14 @@ Before interpreting location-based restaurant patterns:
 - Avoid interpreting coordinate clusters without checking sample sizes.
 - Separate map display filters from the dataset used for statistical calculations.
 - State the geographic coverage and limitations alongside any location-based conclusion.
+
+## Rating distribution interpretation
+
+When analyzing restaurant ratings, inspect the distribution before comparing averages:
+
+- Count records in each rating band and identify sparse groups.
+- Check whether missing ratings are excluded or represented as a separate category.
+- Compare medians and spread where a few extreme values may affect the mean.
+- Keep sample size visible when comparing cuisines or locations.
+- Avoid treating small differences as meaningful without supporting evidence.
+- State the rating field and filtering rules used in the analysis.
