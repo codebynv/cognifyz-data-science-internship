@@ -114,3 +114,8 @@ When analyzing restaurant ratings, inspect the distribution before comparing ave
 - Keep sample size visible when comparing cuisines or locations.
 - Avoid treating small differences as meaningful without supporting evidence.
 - State the rating field and filtering rules used in the analysis.
+
+
+## Missing-Value Analysis
+
+Measure missingness by column and, where useful, by relevant data segment before selecting an imputation or exclusion strategy. Distinguish genuinely absent values from invalid placeholders and preserve a record of transformations. Compare summary statistics before and after treatment to identify unintended distortions.
